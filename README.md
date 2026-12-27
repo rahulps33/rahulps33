@@ -38,7 +38,7 @@ Developed as part of my Master's thesis at TU Dortmund University. An R-based pr
 
 **Technologies:** R, Python, Z3, Marabou, Keras, ONNX
 
-### 4. [SaaS Growth Analytics – Case Study](https://github.com/rahulps33/SaaS-Growth-Analytics-Case-Study)
+### 4. [SaaS Growth Analytics – Business Intelligence & Growth Analysis](https://github.com/rahulps33/SaaS-Growth-Analytics-Case-Study)
 SQL-based analytics project exploring user engagement, application sessionisation, user roles and company-level activity to derive product and growth insights.
 
 **Technologies:** SQL, Google BigQuery, Data Analysis
